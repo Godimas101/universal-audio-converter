@@ -28,6 +28,14 @@ Ticket body shape: see memory `[[feedback-ticket-body-shape]]` — What/Why → 
 - Verify xWMAEncode fallback — tool must still convert to WAV even if `xWMAEncode.exe` isn't present.
 - Test with mono AND stereo sources — SE Sound Blocks want mono, and the tool has a stereo→mono helper.
 
+## Publishing + feedback flow
+
+Wired into the [TCS Discord bot](https://github.com/The-Canadian-Space/tcs-forum-watcher) with tag `Audio Converter` under the `tools` category. Full flow: [`discord/release-and-feedback-flow`](https://docs.thecanadian.space/discord/release-and-feedback-flow/) (wiki, Cloudflare-Access-gated).
+
+- Issues labelled `bug` or `suggestion` → `🐛-tool-feedback` thread (auto). Other labels don't mirror.
+- GitHub releases → persistent thread in `📦-tool-updates`. **Public — users watch this thread for new versions.**
+- **Releases are user-driven.** This tool ships binaries via GitHub Releases; every release posts to Discord. Do NOT run `gh release create` autonomously. If the work looks releasable (new feature, notable fix, packaged binary needs re-cutting), **ask** first with proposed release notes.
+
 ## MUST NOT
 
 - Break the packaged `.exe`.
